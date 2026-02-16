@@ -8,8 +8,3 @@ name = "Docgen"
 [[lean_exe]]
 name = "docgen"
 root = "Main"
-
-[[require]]
-scope = "leanprover"
-name = "doc-gen4"
-rev = "main"
