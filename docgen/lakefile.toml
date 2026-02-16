@@ -1,0 +1,15 @@
+name = "docgen"
+version = "0.1.0"
+defaultTargets = ["docgen"]
+
+[[lean_lib]]
+name = "Docgen"
+
+[[lean_exe]]
+name = "docgen"
+root = "Main"
+
+[[require]]
+scope = "leanprover"
+name = "doc-gen4"
+rev = "main"
